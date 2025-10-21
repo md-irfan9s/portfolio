@@ -1,0 +1,67 @@
+<div class="skill-name-container">
+          <!-- skill 1 -->
+          <div class="skill-image">
+
+            <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-c-language-logo-6563484-5453029.png" alt=""
+            id="icon">
+
+          </div>
+          <!-- skill 2 -->
+
+          <div class="skill-image">
+
+            <img src="https://cdn.iconscout.com/icon/free/png-256/free-java-60-1174953.png?f=webp" alt=""
+            id="icon">
+
+          </div>
+
+          <!-- skill 3 -->
+
+          <div class="skill-image ">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174854.png" alt=""
+            id="icon">
+
+          </div>
+
+          <!-- skill 4 -->
+          <div class="skill-image">
+
+            <img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/121-css3-512.png" alt=""
+            id="icon">
+
+          </div>
+
+          <!-- skill 5 -->
+          
+          <div class="skill-image">
+
+            <img src="https://static-00.iconduck.com/assets.00/tailwind-css-icon-2048x1229-u8dzt4uh.png" alt=""
+            id="icon">
+
+          </div>
+
+          <!-- skill 6 -->
+          <div class="skill-image">
+
+            <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/original/javascript-logo-javascript-icon-transparent-free-png.png" alt=""
+            id="icon">
+
+          </div>
+
+          <!-- skill 7 -->
+          <div class="skill-image">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/2048px-Git_icon.svg.png" alt=""
+            id="icon">
+
+          </div>
+
+          <div class="skill-image">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt=""
+            id="icon">
+
+          </div>
+
+        </div>
